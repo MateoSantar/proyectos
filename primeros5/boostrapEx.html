@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ejemplos del Sistema de Rejilla de Bootstrap</title>
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        .bg-primary,
+        .bg-secondary,
+        .bg-success,
+        .bg-light,
+        .bg-info {
+            padding: 20px;
+            color: white;
+            margin-bottom: 20px;
+        }
+
+        .bg-light {
+            color: black;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container mt-5">
+        <h2>1. Rejilla Básica de 12 Columnas</h2>
+        <div class="row">
+            <div class="col bg-primary">Columna 1</div>
+            <div class="col bg-secondary">Columna 2</div>
+            <div class="col bg-success">Columna 3</div>
+        </div>
+        <h2 class="mt-5">2. Rejilla Responsiva con Diferentes Tamaños de
+            Columnas</h2>
+        <div class="row">
+            <div class="col-sm-12 col-md-8 bg-info">Columna Principal</div>
+            <div class="col-sm-6 col-md-4 bg-light">Columna Lateral</div>
+        </div>
+        <h2 class="mt-5">3. Rejilla Anidada</h2>
+        <div class="row">
+            <div class="col-md-6 bg-primary">
+                Columna 1
+                <div class="row mt-3">
+                    <div class="col-6 bg-secondary">Anidada 1</div>
+                    <div class="col-6 bg-success">Anidada 2</div>
+                </div>
+            </div>
+            <div class="col-md-6 bg-info">Columna 2</div>
+        </div>
+        <h2 class="mt-5">4. Orden de Columnas</h2>
+        <div class="row">
+            <div class="col-md-4 order-md-2 bg-success">Columna 1 (Orden
+                2)</div>
+            <div class="col-md-4 order-md-1 bg-primary">
+                Columna 2 (Orden 1)
+            </div>
+            <div class="col-md-4 order-md-3 bg-secondary">
+                Columna 3 (Orden 3)
+            </div>
+        </div>
+        <h2 class="mt-5">5. Uso de Offsets</h2>
+        <div class="row">
+            <div class="col-md-4 offset-md-4 bg-info text-white">
+                Columna Centradas
+            </div>
+        </div>
+        <h2 class="mt-5">6. Columnas de Ancho Variable</h2>
+        <div class="row">
+            <div class="col-auto bg-primary">
+                Columna Auto
+            </div>
+            <div class="col bg-secondary">
+                Columna Flexible
+            </div>
+            <div class="col bg-success">
+                Columna Flexible
+            </div>
+        </div>
+        <h2 class="mt-5">7. Rejilla con Igual Altura</h2>
+        <div class="row">
+            <div class="col-md-4 bg-primary">
+                <p>Contenido de la Columna 1</p>
+            </div>
+            <div class="col-md-4 bg-secondary">
+                <p>Contenido de la Columna 2 con más texto para demostrar la
+                    altura igualada.</p>
+            </div>
+            <div class="col-md-4 bg-success">
+                <p>Contenido de la Columna 3</p>
+            </div>
+        </div>
+        <h2 class="mt-5">8. Rejilla con Columnas Ocultas</h2>
+        <div class="row">
+            <div class="col-md-4 d-none d-md-block bg-info text-white">
+                Columna Visible en md y superior
+            </div>
+            <div class="col-12 col-md-8 bg-light">
+                Columna Siempre Visible
+            </div>
+        </div>
+        <h2 class="mt-5">9. Rejilla con Alineación Vertical y Horizontal</h2>
+        <div class="row align-items-center justify-content-center">
+            <div class="col-4 bg-primary text-white">Columna 1</div>
+            <div class="col-4 bg-secondary text-white">Columna 2</div>
+        </div>
+        <h2 class="mt-5">10. Rejilla con Breakpoints Personalizados</h2>
+        <div class="row">
+            <div class="col-12 col-sm-6 col-lg-3 bg-primary">Columna 1</div>
+            <div class="col-12 col-sm-6 col-lg-3 bg-secondary">Columna 2</div>
+            <div class="col-12 col-sm-6 col-lg-3 bg-success">Columna 3</div>
+            <div class="col-12 col-sm-6 col-lg-3 bg-info">Columna 4</div>
+        </div>
+    </div>
+    <script 9 Curso Básico de BS Aprendé a programar src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>

@@ -1,27 +1,17 @@
-<?php 
-/*
- * Este es el archivo que procesa las solicitudes.
- * 
- * Los parametros que se envian en la llamada a este script son recibidos
- * en las variables REQUEST, POST o GET, segun el tipo de llamada realizada.
- * 
- * Las entradas deben estar sanitizadas para ser utilizadas, eso es,
- * convertirlas al tipo de dato esperado, de esta manera.
- */
-
-if ($_REQUEST["operador"] == "suma") {
-    print $_REQUEST["operando_1"] + $_REQUEST["operando_2"];
-}
-elseif ($_REQUEST["operador"] == "resta") {
-    print $_REQUEST["operando_1"] - $_REQUEST["operando_2"];
-}
-elseif ($_REQUEST["operador"] == "multiplicacion") {
-    print $_REQUEST["operando_1"] * $_REQUEST["operando_2"];
-}
-elseif ($_REQUEST["operador"] == "division") {
-    print $_REQUEST["operando_1"] / $_REQUEST["operando_2"];
-}
-else {
-    print "ERROR";
+<link href="recursos/bootstrap/bootstrap.min.css" rel="stylesheet">
+<?php
+if ($_SERVER["REQUEST_METHOD"] == "POST") {
+    $monto = floatval($_POST["monto"]);
+    $porcentaje = floatval($_POST["porcentaje"]);
+    if ($monto > 0 && $porcentaje >= 0) {
+        $propina = $monto * $porcentaje / 100;
+        $total = $monto + $propina;
+        echo "<div class='alert alert-success mt-3' role='alert'>";
+        echo "Propina: $" . number_format($propina, 2) . "<br>";
+        echo "Total a pagar: $" . number_format($total, 2);
+        echo "</div>";
+    } else {
+        echo "<div class='alert alert-danger mt-3'>Por favor, ingrese valores válidos.</div>";
+    }
 }
 ?>

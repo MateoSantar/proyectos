@@ -3,58 +3,57 @@
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>PWA Simple</title>
+        <title>Conversor de Monedas</title>
         <link rel="icon" type="image/png" href="img/favicon.png">
-        <link href="recursos/fontawesome/css/all.min.css" rel="stylesheet">
         <link href="recursos/bootstrap/bootstrap.min.css" rel="stylesheet">
         <script src="recursos/jquery/jquery.min.js"></script>
-        <link href="css/estilos.css" rel="stylesheet">
     </head>
-    <body class="d-flex flex-column align-items-center justify-content-start vh-100">
-        <header>
-            <div class="m-2">
-                <a href=".">
-                    <img src="img/icon.png" width="40" alt="">
-                </a>
+    <body class="container mt-4">
+        <div class="row">
+            <div class="col-sm-12 col-md-8 offset-md-2">
+                <h1 class="text-center mb-4">Conversor de monedas</h1>
             </div>
-            <div class="flex-grow-1">
-                <span>Calculadora</span>
-            </div>
-        </header>
-        <div id="pantalla-principal" class="container mt-4">
-            <div class="row">
-                <div class="col-sm-12">
-                    <input type="number" id="campo-operando-1">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-sm-12">
-                    <select id="campo-operador">
-                        <option value="suma">+</option>
-                        <option value="resta">-</option>
-                        <option value="multiplicacion">x</option>
-                        <option value="division">%</option>
-                    </select>
-
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-sm-12">
-                    <input type="number" id="campo-operando-2">
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-sm-12">
-                    <span id="campo-resultado"></span>
-                </div>
-            </div>
-            <div class="row">
-                <div class="col-sm-12">
-                    <a href="#" id="boton-calcular">Calcular</a>
-                </div>
+            <div class="col-sm-12 col-md-8 offset-md-2">
+                <form action="" method="post" class="p-4 border rounded" style="background-color: #f8f9fa;">
+                    <div class="mb-4">
+                        <input type="text" class="form-control" id="monto" name="monto" placeholder="Ingrese el valor del dinero" required>
+                    </div>
+                    <div class="mb-4">
+                        <label for="moneda_origen" class="form-label pb-1">Moneda de origen</label>
+                        <select name="moneda_origen" id="" class="form-select" required>
+                            <option value="USD">Dólares</option>
+                            <option value="EUR">Euros</option>
+                            <option value="GBP">Libras Esterlinas</option>
+                            <option value="JPY">Yenes Japoneses</option>
+                            <option value="CNY">Yuanes Chinos</option>
+                            <option value="INR">Rupias Indias</option>
+                            <option value="MXN">Pesos Mexicanos</option>
+                            <option value="ARS">Pesos Argentinos</option>
+                            <option value="BRL">Reales Brasileños</option>
+                            <option value="COP">Pesos Colombianos</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <label for="moneda_destino" class="form-label pb-1">Moneda de destino</label>
+                        <select name="moneda_destino" id="" class="form-select" required>
+                            <option value="USD">Dólares</option>
+                            <option value="EUR">Euros</option>
+                            <option value="GBP">Libras Esterlinas</option>
+                            <option value="JPY">Yenes Japoneses</option>
+                            <option value="CNY">Yuanes Chinos</option>
+                            <option value="INR">Rupias Indias</option>
+                            <option value="MXN">Pesos Mexicanos</option>
+                            <option value="ARS">Pesos Argentinos</option>
+                            <option value="BRL">Reales Brasileños</option>
+                            <option value="COP">Pesos Colombianos</option>
+                        </select>
+                    </div>
+                    <div class="mb-4">
+                        <button type="submit" class="btn btn-primary">Calcular</button>
+                    </div>
+                </form>
+                <?php include 'calcular.php';?>
             </div>
         </div>
-        <script src="recursos/bootstrap/bootstrap.min.js"></script>
-        <script src="js/app.js"></script>
     </body>
 </html>
