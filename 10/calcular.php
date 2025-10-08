@@ -1,27 +1,22 @@
-<?php 
-/*
- * Este es el archivo que procesa las solicitudes.
- * 
- * Los parametros que se envian en la llamada a este script son recibidos
- * en las variables REQUEST, POST o GET, segun el tipo de llamada realizada.
- * 
- * Las entradas deben estar sanitizadas para ser utilizadas, eso es,
- * convertirlas al tipo de dato esperado, de esta manera.
- */
+<?php
+if ($_SERVER['REQUEST_METHOD'] != 'POST') {
+    return;
+}
 
-if ($_REQUEST["operador"] == "suma") {
-    print $_REQUEST["operando_1"] + $_REQUEST["operando_2"];
+$peso = isset($_POST['peso']) ? floatval($_POST['peso']) : 0;
+$altura = isset($_POST['altura']) ? floatval($_POST['altura']) : 0;
+
+if ($peso <= 0 || $altura <= 0) {
+    echo "<div class='alert alert-danger mt-3'>Por favor, ingrese valores válidos mayores a cero.</div>";
+    return;
 }
-elseif ($_REQUEST["operador"] == "resta") {
-    print $_REQUEST["operando_1"] - $_REQUEST["operando_2"];
+
+if ($altura > 3) {
+    $altura = $altura / 100;
 }
-elseif ($_REQUEST["operador"] == "multiplicacion") {
-    print $_REQUEST["operando_1"] * $_REQUEST["operando_2"];
-}
-elseif ($_REQUEST["operador"] == "division") {
-    print $_REQUEST["operando_1"] / $_REQUEST["operando_2"];
-}
-else {
-    print "ERROR";
-}
+
+$IMC = $peso / ($altura * $altura);
+echo "<div class='alert alert-success mt-3'>";
+echo "Su IMC es igual a " . number_format($IMC, 2);
+echo "</div>";
 ?>
