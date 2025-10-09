@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Calculadora de Propinas</title>
     <link href="recursos/bootstrap/bootstrap.min.css" rel="stylesheet">
     <script src="recursos/jquery/jquery.min.js"></script>
 </head>
@@ -13,8 +13,8 @@
             <div class="col-sm-12 text-center mb-4">
                 <h1>Calculadora de propinas</h1>
             </div>
-            <div class="col-sm-6 offset-sm-3">
-                <form method="post" action="" class="p-4 border rounded" style="background-color: #f8f9fa;">
+            <div class="col-sm-12">
+                <form method="post" action="" class="p-4 border rounded"">
                     <div class="mb-3">
                         <label for="monto" class="form-label">Monto de la cuenta</label>
                         <input type="number" step="0.01" class="form-control" id="monto" name="monto" required>
